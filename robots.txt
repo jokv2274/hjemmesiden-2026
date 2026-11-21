@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /mine-bilder.html
+
+Sitemap: https://hjemmeside-2026.web.app/sitemap.xml

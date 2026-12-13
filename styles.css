@@ -1965,3 +1965,28 @@ body.lightbox-open {
   background: rgba(255, 255, 255, 0.08);
   font-size: 0.9em;
 }
+
+.gallery-item--portrait {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item--portrait img {
+  object-fit: contain;
+}
+
+.detail-image--portrait {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: start;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.detail-image--portrait img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+}
